@@ -17,6 +17,7 @@ rust_defaults {
 
 rust_library {
     name: "libaconfig_storage_read_api",
+    recovery_available: true,
     crate_name: "aconfig_storage_read_api",
     host_supported: true,
     vendor_available: true,

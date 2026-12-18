@@ -21,6 +21,7 @@ rust_defaults {
 
 rust_library {
     name: "libaconfig_storage_write_api",
+    recovery_available: true,
     crate_name: "aconfig_storage_write_api",
     host_supported: true,
     defaults: ["aconfig_storage_write_api.defaults"],
