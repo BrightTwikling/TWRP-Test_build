@@ -21,7 +21,6 @@ PRODUCT_PACKAGES += \
     cgroups.recovery.json \
     charger.recovery \
     init_second_stage.recovery \
-    ld.config.recovery.txt \
     linker.recovery \
     otacerts.recovery \
     recovery \
